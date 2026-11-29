@@ -20,7 +20,10 @@ endfunction
 
 function s:select_element(x)
     " окружить ** текст элемента списка
-    return substitute(a:x, "\\(*[ ]\\+\\)\\(.*\\)", "\\1**\\2**", "")
+    " вариант с обязательными квадратными скобками
+    " return substitute(a:x, "\\(* \\[.\\] \\)\\(.*\\)", "\\1**\\2**", "")
+    " квадратные скобки опциональные
+    return substitute(a:x, "\\(*\\( \\[.\\]\\)\\? \\)\\(.*\\)", "\\1**\\3**", "")
 endfunction
 
 function s:deselect_element(x)
