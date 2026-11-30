@@ -22,7 +22,7 @@
 
     "coll":{
         "prefix": "coll",
-        "description": "скрытый элемент для vimwiki",
+        "description": "скрытый элемент для vimwiki (collapse)",
         "body": [
             "<details>",
             "<summary></summary>",
