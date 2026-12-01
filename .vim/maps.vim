@@ -175,7 +175,7 @@ function! PrevKeyWord()
         throw "No identifier under cursor"
     endif
 
-    if search("\\<" .. selection_text .. "\\>" , 'b') == 0
+    if search("\\<" .. selection_text .. "\\>" , 'bs') == 0
         call setpos(".", oldpos)
     endif
 endfunction
