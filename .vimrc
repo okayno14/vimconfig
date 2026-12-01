@@ -201,6 +201,7 @@ runtime ctrlp.vim
 runtime fuzzbox.vim
 runtime maps.vim
 runtime autocmd.vim
+runtime calendar.vim
 runtime vimwiki.vim
 runtime slime_conf.vim
 " runtime vsnip.vim
