@@ -6,11 +6,12 @@ nnoremap <buffer> <leader>sb :call <SID>toggle_element()
 function s:toggle_element()
     let x = getline(".")
     if s:selected(x)
-        let y = s:deselect_element(x)
+        call setline(".", s:deselect_element(x))
+        delmarks s
     else
-        let y = s:select_element(x)
+        call setline(".", s:select_element(x))
+        mark s
     endif
-    call setline(".", y)
 endfunction
 
 function s:selected(x)
